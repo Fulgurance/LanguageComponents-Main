@@ -1,0 +1,31 @@
+PORT
+    LanguageComponents-Main
+NAME
+    English
+VERSION
+    0.1.0
+ARCHITECTURES
+    x86_64
+DESCRIPTION
+    Virtual installer to setup the english language
+WEBSITE
+    https://github.com/Fulgurance/SystemLanguages-Main/tree/master/English
+DEPENDENCIES
+        @SystemBase-Main:SystemBase>=0.2.0(Pass2)
+KERNELDEPENDENCIES
+OPTIONS
+    name: Britain
+    description: Enable Britain support
+    active: false
+    dependencies:
+    kernelDependencies:
+
+    name: USA
+    description: Enable USA support
+    active: true
+    dependencies:
+    kernelDependencies:
+
+UNIQUEDEPENDENCIES
+UNIQUEOPTIONS
+ALLOWCODEPENDENCIES
