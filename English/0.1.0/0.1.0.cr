@@ -3,7 +3,7 @@ class Target < ISM::VirtualSoftware
     def deploy
         super
 
-        usingGlibc = component("C-Library").uniqueDependencyIsEnabled("Glibc")
+        usingGlibc = component("C-Library").uniqueDependencyIsEnabled("@ProgrammingTools-Main:Glibc")
 
         if usingGlibc
             if option("Britain")
