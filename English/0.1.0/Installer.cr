@@ -3,6 +3,8 @@ class Target < ISM::VirtualSoftware
     def deploy
         super
 
+        makeDirectory("#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}/usr/lib/locale")
+
         usingGlibc = component("C-Library").uniqueDependencyIsEnabled("@ProgrammingTools-Main:Glibc")
 
         if usingGlibc
