@@ -9,11 +9,11 @@ class Target < ISM::SemiVirtualSoftware
 
         if usingGlibc
             if option("Britain")
-                runLocaledefCommand("--no-archive --prefix=#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath} -i en_GB -f UTF-8 en_GB.UTF-8")
+                runLocaledefCommand("--no-archive -i en_GB -f UTF-8 #{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}/usr/lib/locale/en_GB.utf8")
             end
 
             if option("USA")
-                runLocaledefCommand("--no-archive --prefix=#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath} -i en_US -f UTF-8 en_US.UTF-8")
+                runLocaledefCommand("--no-archive -i en_US -f UTF-8 #{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}/usr/lib/locale/en_US.utf8")
             end
         end
     end
