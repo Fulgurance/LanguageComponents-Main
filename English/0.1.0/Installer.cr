@@ -1,6 +1,6 @@
-class Target < ISM::VirtualSoftware
+class Target < ISM::SemiVirtualSoftware
 
-    def deploy
+    def prepareInstallation
         super
 
         makeDirectory("#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}/usr/lib/locale")
