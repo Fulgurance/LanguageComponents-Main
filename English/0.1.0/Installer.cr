@@ -11,7 +11,7 @@ class Target < ISM::VirtualSoftware
             end
 
             if option("USA")
-                runLocaledefCommand("--no-archive --prefix=#{builtSoftwareDirectorybuiltSoftwareDirectoryPath} -i en_US -f UTF-8 en_US.UTF-8")
+                runLocaledefCommand("--no-archive --prefix=#{builtSoftwareDirectoryPath} -i en_US -f UTF-8 en_US.UTF-8")
             end
         end
     end
