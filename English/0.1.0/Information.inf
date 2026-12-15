@@ -16,7 +16,6 @@ KERNELDEPENDENCIES
 OPTIONS
     name: Britain
     description: Enable Britain support
-    active: false
     dependencies:
     kernelDependencies:
 
@@ -27,5 +26,5 @@ OPTIONS
     kernelDependencies:
 
 UNIQUEDEPENDENCIES
-UNIQUEOPTIONS
+OPTIONGROUPS
 ALLOWCODEPENDENCIES
