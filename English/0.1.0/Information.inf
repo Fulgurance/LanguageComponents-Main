@@ -11,7 +11,7 @@ DESCRIPTION
 WEBSITE
     https://github.com/Fulgurance/SystemLanguages-Main/tree/master/English
 DEPENDENCIES
-        @SystemBase-Main:SystemBase>=0.2.0(Pass2)
+    @SystemBase-Main:SystemBase>=0.2.0(Pass2)
 OPTIONS
     name: Britain
     description: Enable Britain support
